@@ -97,9 +97,49 @@ python tasks/sine_wave_task.py
 ```
 
 **Character-level text generation** (saves to `outputs/char_rnn_results.txt`):
+
 ```bash
 python tasks/char_rnn_task.py
 ```
+
+---
+
+### 4. Video Demo (Required Deliverable)
+
+The lab requires a short video showing your RNN in action. Record your screen while running one of the demo scripts below.
+
+**Option A — Sine wave prediction:**
+
+```bash
+python tasks/sine_wave_task.py
+```
+
+Then open and show `outputs/sine_wave_results.png` (loss curves + predictions vs ground truth).
+
+**Option B — Character-level text generation:**
+
+```bash
+python tasks/char_rnn_task.py
+```
+
+Show the terminal output of generated text and `outputs/char_rnn_results.txt`.
+
+**Recording tools (pick any):**
+
+| OS | Tool | How |
+| -- | ---- | --- |
+| Windows | Xbox Game Bar | `Win + G` → Start recording |
+| Windows | OBS Studio | Free, [obsproject.com](https://obsproject.com) |
+| macOS | QuickTime Player | File → New Screen Recording |
+| Any | OBS Studio | Free, cross-platform |
+
+**What your video should include:**
+
+1. Run the demo script in the terminal
+2. Show the output plot or generated text
+3. Briefly explain what the RNN learned (narration or text overlay)
+
+Aim for **1–3 minutes**. Submit the video file alongside your completed notebook.
 
 ---
 
